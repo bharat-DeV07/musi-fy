@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: gilroy;
+    color: #fff;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 85%;
+    width:100%;
+    background-color: #111;
+    display: flex;
+    padding: 5vw 10vw;
+}
+#left{
+    height: 100%;
+    width:45%;
+    background-color:#333;
+    /*background-image: url(left\ img.webp);*/
+    background-size: cover;
+    background-position: center;
+    
+}
+#right{
+    height: 100%;
+    width: 55%;
+    background-color:rgb(65, 65, 65)
+   
+}
+#all-songs{
+    margin-top: 5px;
+    height: 90px;
+    padding: 15px 10px;
+    
+}
+.song-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top:1px solid #5a5a5a;
+    padding: 18px 15px 10px;
+    box-shadow: 10px 10px 10px rgba(87, 53, 48, 0);
+}
+.song-card:hover{
+    background-color: #444;
+}
+.song-card:nth-last-child(1){
+    border-bottom: 1px solid #5a5a5a;
+}
+.song-card .part1{
+    display:flex;
+    align-items: center; 
+    justify-content: space-between;
+    
+    
+}
+.song-card img{
+    height:55px;
+    width:55px;
+    margin-right: 20px;
+    
+}
+.part1 img{
+    display: flex;
+    align-items: center;
+    height:55px;
+    width:55px;
+    
+}
+.song-card h2{
+    font-size: 15px;
+    font-weight: 500;
+}
+#right h3{
+    text-align: center;
+}
+#player{
+    height: 15%;
+    width: 100%;
+    background-color:#000;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
+}
+#player h3{
+    background-color: rgb(69, 69, 69);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#player h3 i{
+    font-size: 20px;
+
+}
+#player h3:active{
+    scale:0.9;
+}
